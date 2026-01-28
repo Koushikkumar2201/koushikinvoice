@@ -1,0 +1,9 @@
+
+{
+  "name": "UltrakeyInvoiceHub",
+  "description": "A comprehensive billing, quotation, and invoice management system with multi-language support, dashboard analytics, and client/product tracking.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
